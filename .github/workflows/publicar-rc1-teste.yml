@@ -27,15 +27,15 @@ jobs:
         with:
           persist-credentials: false
       - uses: actions/configure-pages@983d7736d9b0ae728b81ab479565c72886d7745b # v5
-      - name: Validar e copiar apenas os 39 assets aprovados
+      - name: Validar e copiar apenas os 41 assets aprovados
         shell: python
         run: |
           import hashlib, json, pathlib, shutil
           root = pathlib.Path.cwd()
           records = json.loads((root / '.github/rc1-files.json').read_text(encoding='utf-8-sig'))
-          assert len(records) == 39
+          assert len(records) == 41
           names = [r['path'] for r in records]
-          assert len(set(names)) == 39
+          assert len(set(names)) == 41
           site = root / '_site'
           site.mkdir()
           for record in records:

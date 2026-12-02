@@ -23,14 +23,21 @@
   <!-- iOS meta tags & icons -->
   <meta name="mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black">
-  <meta name="apple-mobile-web-app-title" content="bob_manager_mobile">
+  <meta name="apple-mobile-web-app-title" content="BOB Manager">
   <link rel="apple-touch-icon" href="icons/Icon-192.png">
 
   <!-- Favicon -->
   <link rel="icon" type="image/png" href="favicon.png"/>
 
-  <title>bob_manager_mobile</title>
+  <title>BOB Manager</title>
   <link rel="manifest" href="manifest.json">
+  <script>
+    if (location.hostname === 'teste.bobmanager.blueonblack.pt') {
+      document.title = 'BOB TESTE';
+      document.querySelector('meta[name="apple-mobile-web-app-title"]').content = document.title;
+      document.querySelector('link[rel="manifest"]').href = 'manifest-teste.json';
+    }
+  </script>
 </head>
 <body>
   <!--

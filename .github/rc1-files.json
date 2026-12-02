@@ -6,13 +6,13 @@
   },
   {
     "path": "assets/AssetManifest.bin",
-    "bytes": 117,
-    "sha256": "00af55ad3d6f21898fe77e0ff092d1a1cda52c941b6860e9928d45c8af8c095d"
+    "bytes": 222,
+    "sha256": "4cae41dee7a752c686dc726ace813d0ce6a89874e581d0bad732abb5176a8e9c"
   },
   {
     "path": "assets/AssetManifest.bin.json",
-    "bytes": 158,
-    "sha256": "8460b5f4299ca1ed677c5a54c8038ae9cf1f26f6e91966b1b767ca6cb6d2e5d2"
+    "bytes": 298,
+    "sha256": "731b847a7a2347cbe5f0d54eb8e808a4b294601392dd044a2e17fff77e8687a0"
   },
   {
     "path": "assets/FontManifest.json",
@@ -25,9 +25,14 @@
     "sha256": "32ed5a8c3de8244ae901eff5e120ca699f20e594b97847cec189c7b46eadc7e7"
   },
   {
+    "path": "assets/assets/branding/bob_teste_launcher_source.png",
+    "bytes": 939023,
+    "sha256": "7b5f7338b824d57298539c407adbb24c3b20fed45fa36dd4999b4c271f1b8011"
+  },
+  {
     "path": "assets/fonts/MaterialIcons-Regular.otf",
-    "bytes": 41280,
-    "sha256": "9dcf373e6f91181802d05de8f21e09e419401eff078a5b72ec6a92749d82a85b"
+    "bytes": 41200,
+    "sha256": "750f28a0ef05bb26e1e811101f4765a727ed11454ee7eb478d12e508ba07abf5"
   },
   {
     "path": "assets/packages/cupertino_icons/assets/CupertinoIcons.ttf",
@@ -136,8 +141,8 @@
   },
   {
     "path": "favicon.png",
-    "bytes": 917,
-    "sha256": "7ab2525f4b86b65d3e4c70358a17e5a1aaf6f437f99cbcc046dad73d59bb9015"
+    "bytes": 1526,
+    "sha256": "db1d9fad0ff456eca24300a80f767b188f066ca0cd3071d71f95c98b9f33ff5f"
   },
   {
     "path": "flutter.js",
@@ -146,8 +151,8 @@
   },
   {
     "path": "flutter_bootstrap.js",
-    "bytes": 9973,
-    "sha256": "9dab76a5304642cdeca680a91cd3f56eec313322043a42087e8d257243ccd407"
+    "bytes": 9974,
+    "sha256": "4eb37227a46e0544cf5b4346fab0ebb281c30db06e048f086dc88a8d0734f2af"
   },
   {
     "path": "flutter_service_worker.js",
@@ -156,38 +161,43 @@
   },
   {
     "path": "icons/Icon-192.png",
-    "bytes": 5292,
-    "sha256": "3dce99077602f70421c1c6b2a240bc9b83d64d86681d45f2154143310c980be3"
+    "bytes": 28062,
+    "sha256": "e2d9f66cbb0bb1aedea9354594435eb01325570dd272acd05d419ae9363d7fd5"
   },
   {
     "path": "icons/Icon-512.png",
-    "bytes": 8252,
-    "sha256": "baccb205ae45f0b421be1657259b4943ac40c95094ab877f3bcbe12cd544dcbe"
+    "bytes": 180952,
+    "sha256": "0bdd6105955a393f3dcf9216c3926f8716814a7e1e82c5421f585afa29685a41"
   },
   {
     "path": "icons/Icon-maskable-192.png",
-    "bytes": 5594,
-    "sha256": "d2c842e22a9f4ec9d996b23373a905c88d9a203b220c5c151885ad621f974b5c"
+    "bytes": 18774,
+    "sha256": "b27b7ae79d230ef4e31335c81f999a529468ae2b1038672df3577f651d6d41e4"
   },
   {
     "path": "icons/Icon-maskable-512.png",
-    "bytes": 20998,
-    "sha256": "6aee06cdcab6b2aef74b1734c4778f4421d2da100b0ff9e52b21b55240202929"
+    "bytes": 117458,
+    "sha256": "cc2ac6651addb4ed47b18a2b3822b97f76db85b9f49daff80841ceaedb114706"
   },
   {
     "path": "index.html",
-    "bytes": 1524,
-    "sha256": "309b04ae7fb0a78ba6e3e639ee046c9ba418819f7237a4d2d860e6e96127e6d8"
+    "bytes": 1823,
+    "sha256": "a457eeca7e1b2eecde9b2698ac8f58c053ca64f333f377d213b73ca884656be6"
   },
   {
     "path": "main.dart.js",
-    "bytes": 7370084,
-    "sha256": "30ebdf49b1b55ae418cd35d397dfd3a75671be9179097d1a28ef2ee6ae9865bd"
+    "bytes": 7375321,
+    "sha256": "065b9d0fec594b22f9a574e5de615e9b4ecde91a0ddfd8b1cf80ef1c93de49ac"
+  },
+  {
+    "path": "manifest-teste.json",
+    "bytes": 929,
+    "sha256": "fa8aba8545df5ba4c52a299e0dd33505c9ae71b7d195540da03f3bbdcb2a9bb2"
   },
   {
     "path": "manifest.json",
-    "bytes": 932,
-    "sha256": "af8f623acdf498a7ae1c25f0bf9d6a3fb6e7c87bf1f69a3bdc889cf3586423ab"
+    "bytes": 933,
+    "sha256": "467b69096d12d81d5bee6212da7db47dd356cd14005ee0472ea84b02accf3e67"
   },
   {
     "path": "version.json",
