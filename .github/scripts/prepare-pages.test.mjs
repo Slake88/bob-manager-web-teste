@@ -66,6 +66,14 @@ for (const pack of [older, current]) {
       '--archive', tar, '--manifest', join(env.root, manifest), '--sha256', pack.sha,
     ], {encoding: 'utf8'}));
     assert.deepEqual(report.files.map(file => file.path), allowed);
+    assert.equal(report.format, 'gnu');
+    assert.deepEqual(report.files.map(({path, archivePath, mode}) => [archivePath, mode]),
+      allowed.map(path => ['./' + path, '0644']));
+    const dirs = [...new Set(allowed.flatMap(path =>
+      path.split('/').slice(0, -1).map((_, index, parents) =>
+        './' + parents.slice(0, index + 1).join('/') + '/'))), './'].sort();
+    assert.deepEqual(report.directories.map(({path, mode}) => [path, mode]),
+      dirs.map(path => [path, '0755']));
     assert.equal(report.sha256, hash(readFileSync(tar)));
     if (process.env.BOB_TAR_EVIDENCE) {
       const evidence = process.env.BOB_TAR_EVIDENCE;

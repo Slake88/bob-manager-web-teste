@@ -1,11 +1,11 @@
 import argparse
 import hashlib
-import io
 import json
 import os
 from pathlib import Path, PurePosixPath
 import re
 import stat
+import subprocess
 import tarfile
 
 
@@ -27,6 +27,7 @@ def canonical(name):
     return (
         re.fullmatch(r"[A-Za-z0-9._/-]+", name)
         and PurePosixPath(name).as_posix() == name
+        and ".." not in name
         and all(part and part != "_site" for part in parts)
         and (name in {MARKER, NOJEKYLL} or all(not p.startswith(".") for p in parts))
     )
@@ -67,29 +68,67 @@ def regular_bytes(root, name):
     return path.read_bytes()
 
 
+def expected_directories(files):
+    return {"."} | {
+        parent.as_posix()
+        for name in files
+        for parent in PurePosixPath(name).parents
+    }
+
+
 def validate_tar(archive, expected):
     require(0 < archive.stat().st_size < 10_000_000_000, "Dimensão do tar inválida.")
     records = {}
+    directories = {}
+    expected_dirs = expected_directories(expected)
     end = 0
-    with tarfile.open(archive, "r:") as tar:
+    with archive.open("rb") as headers, tarfile.open(archive, "r:") as tar:
         for member in tar:
             name = member.name
-            require(member.type == tarfile.REGTYPE and not member.linkname,
-                    f"Entrada que não é um ficheiro regular no tar: {name}")
             require(member.offset == end and member.offset_data == end + tarfile.BLOCKSIZE,
                     "O tar contém cabeçalhos adicionais.")
-            require(canonical(name), f"Caminho não canónico no tar: {name}")
-            require(name not in records, f"Caminho duplicado no tar: {name}")
-            require(name in expected, f"Caminho inesperado no tar: {name}")
-            with tar.extractfile(member) as content:
-                actual = hashlib.file_digest(content, "sha256").hexdigest()
-            require(actual == expected[name], f"SHA-256 divergente no tar: {name}")
-            records[name] = {"path": name, "bytes": member.size, "sha256": actual}
+            headers.seek(end)
+            header = headers.read(tarfile.BLOCKSIZE)
+            require(header[257:265] == tarfile.GNU_MAGIC, "Cabeçalho fora do formato GNU tar.")
+            raw, _, padding = header[:100].partition(b"\0")
+            require(not any(padding) and raw.startswith(b"./"), "Cabeçalho sem prefixo ./ válido.")
+            require(member.type in {tarfile.REGTYPE, tarfile.DIRTYPE} and not member.linkname,
+                    f"Entrada que não é um ficheiro regular ou diretório no tar: {name}")
+            is_dir = member.type == tarfile.DIRTYPE
+            path = raw[2:].decode("ascii")
+            if is_dir and path.endswith("/"):
+                path = path[:-1]
+            path = "." if raw == b"./" and is_dir else path
+            require((path == "." and raw == b"./" or canonical(path))
+                    and raw == (b"./" if path == "." else
+                                ("./" + path + ("/" if is_dir else "")).encode("ascii")),
+                    f"Caminho não canónico no tar: {name}")
+            require(path not in records and path not in directories,
+                    f"Caminho duplicado no tar: {path}")
+            require((path == ".") == (end == 0), "Raiz ./ ausente ou fora da primeira entrada.")
+            if path != ".":
+                require(PurePosixPath(path).parent.as_posix() in directories,
+                        f"Diretório pai ausente ou fora de ordem: {path}")
+            if is_dir:
+                require(path in expected_dirs, f"Diretório inesperado no tar: {path}")
+                require(member.size == 0 and member.mode == 0o755,
+                        f"Dimensão ou permissões de diretório inválidas: {path}")
+                directories[path] = {"path": raw.decode("ascii"), "mode": "0755"}
+            else:
+                require(path in expected, f"Caminho inesperado no tar: {path}")
+                require(member.mode == 0o644, f"Permissões de ficheiro inválidas: {path}")
+                with tar.extractfile(member) as content:
+                    actual = hashlib.file_digest(content, "sha256").hexdigest()
+                require(actual == expected[path], f"SHA-256 divergente no tar: {path}")
+                records[path] = {"path": path, "archivePath": raw.decode("ascii"),
+                                 "mode": "0644", "bytes": member.size, "sha256": actual}
             end = member.offset_data + (
                 (member.size + tarfile.BLOCKSIZE - 1) // tarfile.BLOCKSIZE
             ) * tarfile.BLOCKSIZE
     require(records.keys() == expected.keys(),
             "Ficheiros em falta no tar: " + ", ".join(sorted(expected.keys() - records.keys())))
+    require(directories.keys() == expected_dirs,
+            "Diretórios em falta no tar: " + ", ".join(sorted(expected_dirs - directories.keys())))
     with archive.open("rb") as stream:
         stream.seek(end)
         require(stream.read(2 * tarfile.BLOCKSIZE) == bytes(2 * tarfile.BLOCKSIZE),
@@ -99,19 +138,26 @@ def validate_tar(archive, expected):
         stream.seek(0)
         archive_hash = hashlib.file_digest(stream, "sha256").hexdigest()
     return {"sha256": archive_hash, "bytes": archive.stat().st_size,
+            "format": "gnu", "directories": [directories[name] for name in sorted(directories)],
             "files": [records[name] for name in sorted(records)]}
 
 
 def package(site, archive, expected):
     require(site.is_dir() and not site.is_symlink(), "Diretório de publicação inválido.")
-    with tarfile.open(archive, "x", format=tarfile.USTAR_FORMAT) as tar:
-        for name, checksum in sorted(expected.items()):
-            data = regular_bytes(site, name)
-            require(digest(data) == checksum, f"SHA-256 divergente na preparação do tar: {name}")
-            member = tarfile.TarInfo(name)
-            member.mode = 0o644
-            member.size = len(data)
-            tar.addfile(member, io.BytesIO(data))
+    site = site.resolve()
+    require(not archive.resolve().is_relative_to(site), "O tar deve ficar fora da área de publicação.")
+    for name, checksum in expected.items():
+        require(digest(regular_bytes(site, name)) == checksum,
+                f"SHA-256 divergente na preparação do tar: {name}")
+    env = {**os.environ, "LC_ALL": "C"}
+    env.pop("TAR_OPTIONS", None)
+    version = subprocess.check_output(["tar", "--version"], env=env)
+    require(version.startswith(b"tar (GNU tar) "), "É necessário GNU tar.")
+    with archive.open("xb") as stream:
+        subprocess.run(["tar", "--format=gnu", "--sort=name", "--mtime=@0",
+                        "--owner=0", "--group=0", "--numeric-owner", "--mode=u=rwX,go=rX",
+                        "--directory", str(site), "--create", "--file=-", "."],
+                       check=True, stdout=stream, env=env)
     return validate_tar(archive, expected)
 
 
