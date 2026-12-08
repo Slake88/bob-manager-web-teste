@@ -1,10 +1,11 @@
 import assert from 'node:assert/strict';
 import {execFileSync} from 'node:child_process';
 import {createHash} from 'node:crypto';
-import {cpSync, existsSync, mkdirSync, mkdtempSync, readFileSync, readdirSync, realpathSync, renameSync, rmSync, symlinkSync, writeFileSync} from 'node:fs';
+import {copyFileSync, cpSync, existsSync, mkdirSync, mkdtempSync, readFileSync, readdirSync, realpathSync, renameSync, rmSync, symlinkSync, writeFileSync} from 'node:fs';
 import {tmpdir} from 'node:os';
 import {basename, dirname, join} from 'node:path';
 import {test} from 'node:test';
+import {fileURLToPath} from 'node:url';
 import {preparePages} from './prepare-pages.mjs';
 
 const hash = data => createHash('sha256').update(data).digest('hex');
@@ -59,6 +60,19 @@ for (const pack of [older, current]) {
     assert.deepEqual(staged, allowed);
     assert.equal(readFileSync(join(site, '.nojekyll')).length, 0);
     assert.equal(hash(readFileSync(join(env.root, manifest))), pack.sha);
+    const tar = join(env.root, 'artifact.tar');
+    const report = JSON.parse(execFileSync(process.env.BOB_PAGES_PYTHON || 'python3', [
+      fileURLToPath(new URL('./package-pages.py', import.meta.url)), '--site', site,
+      '--archive', tar, '--manifest', join(env.root, manifest), '--sha256', pack.sha,
+    ], {encoding: 'utf8'}));
+    assert.deepEqual(report.files.map(file => file.path), allowed);
+    assert.equal(report.sha256, hash(readFileSync(tar)));
+    if (process.env.BOB_TAR_EVIDENCE) {
+      const evidence = process.env.BOB_TAR_EVIDENCE;
+      const label = `pages-${pack.count}`;
+      copyFileSync(tar, join(evidence, label + '.tar'));
+      writeFileSync(join(evidence, label + '.json'), JSON.stringify(report, null, 2) + '\n');
+    }
   });
 }
 
