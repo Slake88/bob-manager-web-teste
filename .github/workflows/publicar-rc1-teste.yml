@@ -7,6 +7,18 @@ on:
         description: 'Escrever PUBLICAR-BOB-TESTE para publicar os assets deste commit'
         required: true
         type: string
+      commit_web:
+        description: SHA completo do commit Web aprovado em main
+        required: true
+        type: string
+      manifesto:
+        description: Nome do ficheiro SHA-256 aprovado em .github/release-manifests
+        required: true
+        type: string
+      manifesto_sha256:
+        description: SHA-256 aprovado do ficheiro de checksums Web
+        required: true
+        type: string
 
 permissions: {}
 
@@ -16,7 +28,7 @@ concurrency:
 
 jobs:
   preparar:
-    if: github.repository == 'Slake88/bob-manager-web-teste' && github.ref == 'refs/heads/main' && inputs.confirmacao == 'PUBLICAR-BOB-TESTE'
+    if: github.event_name == 'workflow_dispatch' && github.repository == 'Slake88/bob-manager-web-teste' && github.ref == 'refs/heads/main' && inputs.confirmacao == 'PUBLICAR-BOB-TESTE'
     runs-on: ubuntu-24.04
     timeout-minutes: 10
     permissions:
@@ -25,38 +37,25 @@ jobs:
     steps:
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
         with:
+          ref: ${{ github.sha }}
           persist-credentials: false
       - uses: actions/configure-pages@983d7736d9b0ae728b81ab479565c72886d7745b # v5
-      - name: Validar e copiar apenas os 41 assets aprovados
-        shell: python
+        id: pages
+      - name: Validar o commit e preparar apenas os assets do manifesto aprovado
+        env:
+          APPROVED_COMMIT: ${{ inputs.commit_web }}
+          MANIFEST_NAME: ${{ inputs.manifesto }}
+          MANIFEST_SHA256: ${{ inputs.manifesto_sha256 }}
+          PAGES_URL: ${{ steps.pages.outputs.base_url }}
         run: |
-          import hashlib, json, pathlib, shutil
-          root = pathlib.Path.cwd()
-          records = json.loads((root / '.github/rc1-files.json').read_text(encoding='utf-8-sig'))
-          assert len(records) == 41
-          names = [r['path'] for r in records]
-          assert len(set(names)) == 41
-          site = root / '_site'
-          site.mkdir()
-          for record in records:
-              path = pathlib.PurePosixPath(record['path'])
-              assert not path.is_absolute() and not set(path.parts) & {'..', '.git', '.github', '_site'}
-              source = root / path
-              assert source.is_file() and not source.is_symlink()
-              data = source.read_bytes()
-              assert len(data) == record['bytes']
-              assert hashlib.sha256(data).hexdigest().upper() == record['sha256'].upper(), str(path)
-              target = site / path
-              target.parent.mkdir(parents=True, exist_ok=True)
-              target.write_bytes(data)
-          assert '<base href="/">' in (site / 'index.html').read_text()
-          assert (root / 'CNAME').read_text().strip() == 'teste.bobmanager.blueonblack.pt'
-          shutil.copyfile(root / 'CNAME', site / 'CNAME')
-          (site / '.nojekyll').touch()
-      - uses: actions/upload-pages-artifact@7b1f4a764d45c48632c6b24a0339c27f5614fb0b # v4
+          node .github/scripts/prepare-pages.mjs
+          python3 .github/scripts/package-pages.py --archive "$RUNNER_TEMP/artifact.tar"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
         with:
-          path: _site
+          name: github-pages
+          path: ${{ runner.temp }}/artifact.tar
           retention-days: 7
+          if-no-files-found: error
 
   publicar:
     needs: preparar
@@ -72,3 +71,5 @@ jobs:
       - name: Publicar no GitHub Pages TESTE
         id: deployment
         uses: actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e # v4
+        with:
+          artifact_name: github-pages
