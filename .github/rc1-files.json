@@ -6,13 +6,13 @@
   },
   {
     "path": "assets/AssetManifest.bin",
-    "sha256": "4cae41dee7a752c686dc726ace813d0ce6a89874e581d0bad732abb5176a8e9c",
-    "bytes": 222
+    "sha256": "2f8371f5665ae34f526234f50bfdcde9222ee5d0d780c34cde8ad2b06c3ddd72",
+    "bytes": 585
   },
   {
     "path": "assets/AssetManifest.bin.json",
-    "sha256": "731b847a7a2347cbe5f0d54eb8e808a4b294601392dd044a2e17fff77e8687a0",
-    "bytes": 298
+    "sha256": "abfeaaa186e4a7c1991b0c839790c4186f306039dcebac7bf2dcc8b4d0fe44c3",
+    "bytes": 782
   },
   {
     "path": "assets/FontManifest.json",
@@ -25,14 +25,39 @@
     "bytes": 1428448
   },
   {
+    "path": "assets/assets/bar/drinks/agua.webp",
+    "sha256": "e43910423cb89cbb68bbd6deb069bcfb77c31b9c226de54e2559dbbd8f8b1354",
+    "bytes": 95302
+  },
+  {
+    "path": "assets/assets/bar/drinks/cerveja.webp",
+    "sha256": "5e166f7149a2d86a716a5fa5c7066e254ae7602abb16ae1341833b8b16d30de3",
+    "bytes": 116934
+  },
+  {
+    "path": "assets/assets/bar/drinks/destilado.webp",
+    "sha256": "fd0d5a378799fa9ae39d1c7887b57466b99feb4570ce112e2f5362fedcd63c69",
+    "bytes": 174040
+  },
+  {
+    "path": "assets/assets/bar/drinks/sumo.webp",
+    "sha256": "9b2ffaba96e0c6b3aa8f1a4495c3981f702d295ea11d1dffeb418ec26c6c80b2",
+    "bytes": 79742
+  },
+  {
+    "path": "assets/assets/bar/drinks/vinho.webp",
+    "sha256": "537d50539b16139d8c773981b8267102fd0ff21bb8a1d2e074318a276c4766ab",
+    "bytes": 56186
+  },
+  {
     "path": "assets/assets/branding/bob_teste_launcher_source.png",
     "sha256": "7b5f7338b824d57298539c407adbb24c3b20fed45fa36dd4999b4c271f1b8011",
     "bytes": 939023
   },
   {
     "path": "assets/fonts/MaterialIcons-Regular.otf",
-    "sha256": "2378f5f77b4951f524773c8f2fb626a8f7e8d1d1fea62610908afbc58877787b",
-    "bytes": 41668
+    "sha256": "ddfe3d1c911a839ba5690f61a7cbabea788a9a65751de8eb5a2e4669f8515ca6",
+    "bytes": 42088
   },
   {
     "path": "assets/packages/cupertino_icons/assets/CupertinoIcons.ttf",
@@ -151,7 +176,7 @@
   },
   {
     "path": "flutter_bootstrap.js",
-    "sha256": "e6bb2b6fb83c4647606101de3f1faa5a1f7967b89bbcff9c51949043ca185117",
+    "sha256": "75dc39722137ec853e37f850d0573e3b11b658cda2a05e4080ef7c506458df63",
     "bytes": 9974
   },
   {
@@ -186,8 +211,8 @@
   },
   {
     "path": "main.dart.js",
-    "sha256": "0d57981712c2f02a735a6e1ca01ec7aa985c46bc47cdf261d845b1b964890d6d",
-    "bytes": 7553278
+    "sha256": "eadbedad4861a56c5e493bb4e25b1663d59ef742aa43311520ced1a89c94f2ba",
+    "bytes": 7570599
   },
   {
     "path": "manifest-teste.json",
