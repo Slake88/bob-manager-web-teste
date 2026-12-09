@@ -6,13 +6,13 @@
   },
   {
     "path": "assets/AssetManifest.bin",
-    "sha256": "2f8371f5665ae34f526234f50bfdcde9222ee5d0d780c34cde8ad2b06c3ddd72",
-    "bytes": 585
+    "sha256": "a534e4dbfa185ea5236c322b4d9079b85c0a3192ba3b1fd36e24dbef7ceff685",
+    "bytes": 654
   },
   {
     "path": "assets/AssetManifest.bin.json",
-    "sha256": "abfeaaa186e4a7c1991b0c839790c4186f306039dcebac7bf2dcc8b4d0fe44c3",
-    "bytes": 782
+    "sha256": "8abae1e0ab23c72c8344dcf0f0f61d6fee41efdf4744fa26871e4c16620901b0",
+    "bytes": 874
   },
   {
     "path": "assets/FontManifest.json",
@@ -23,6 +23,11 @@
     "path": "assets/NOTICES",
     "sha256": "32ed5a8c3de8244ae901eff5e120ca699f20e594b97847cec189c7b46eadc7e7",
     "bytes": 1428448
+  },
+  {
+    "path": "assets/assets/bar/account_card.jpg",
+    "sha256": "ce9e834b29346786036aa4e9a9478bfd93dd653a4e4d0d3bb3ac737d730eb23d",
+    "bytes": 24473
   },
   {
     "path": "assets/assets/bar/drinks/agua.webp",
@@ -56,8 +61,8 @@
   },
   {
     "path": "assets/fonts/MaterialIcons-Regular.otf",
-    "sha256": "ddfe3d1c911a839ba5690f61a7cbabea788a9a65751de8eb5a2e4669f8515ca6",
-    "bytes": 42088
+    "sha256": "2927c970179be1631445461f43e683cfdcbecc87ed9b4701918f7319d6739c1a",
+    "bytes": 42188
   },
   {
     "path": "assets/packages/cupertino_icons/assets/CupertinoIcons.ttf",
@@ -176,8 +181,8 @@
   },
   {
     "path": "flutter_bootstrap.js",
-    "sha256": "75dc39722137ec853e37f850d0573e3b11b658cda2a05e4080ef7c506458df63",
-    "bytes": 9974
+    "sha256": "7145c47a93aed2fbd303b77ebaa852d567f5b8e71cb7710bb71d6459a59e1f07",
+    "bytes": 9975
   },
   {
     "path": "flutter_service_worker.js",
@@ -211,8 +216,8 @@
   },
   {
     "path": "main.dart.js",
-    "sha256": "eadbedad4861a56c5e493bb4e25b1663d59ef742aa43311520ced1a89c94f2ba",
-    "bytes": 7570599
+    "sha256": "eac94ba9d3e188d1796e546318a856f04d925c18d7ee01466910510f8833cdc0",
+    "bytes": 7588087
   },
   {
     "path": "manifest-teste.json",
