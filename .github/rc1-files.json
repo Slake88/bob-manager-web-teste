@@ -6,13 +6,13 @@
   },
   {
     "path": "assets/AssetManifest.bin",
-    "bytes": 7658,
-    "sha256": "3ebdf3efaf39c668f2185121e3eee7eb10b60a3c061eada987b71e1f881c4d8a"
+    "bytes": 7884,
+    "sha256": "6771c59dae04991b092912d3681fb97e466061e27d047a240b8a735c241715cd"
   },
   {
     "path": "assets/AssetManifest.bin.json",
-    "bytes": 10214,
-    "sha256": "dbf19b69efa033f0e44ca1c0e6d7a2f3266f0ee3c471a6a2f3640cf2bb3a8222"
+    "bytes": 10514,
+    "sha256": "7d1c10d44593718e792bd1304ee35ae925e9bb80262f26b736a5c1232f444b3c"
   },
   {
     "path": "assets/FontManifest.json",
@@ -56,8 +56,8 @@
   },
   {
     "path": "assets/assets/bar/gallery/catalogo.json",
-    "bytes": 9585,
-    "sha256": "64e3645b5b4d3bd451c7934be7aaca91a926ea2d3a099dba4ba748db17f29c64"
+    "bytes": 9905,
+    "sha256": "b040ffb0046f6130d14b50d201ec3ad3b3fda5136c2895a837311527efebf56c"
   },
   {
     "path": "assets/assets/bar/gallery/imagens/7up-lata.webp",
@@ -188,6 +188,16 @@
     "path": "assets/assets/bar/gallery/imagens/jantares-prato-generico.webp",
     "bytes": 15728,
     "sha256": "a365f5206a47a06e0619b17a85baff2a4dcb8213ab49c360805f417ad248d3fa"
+  },
+  {
+    "path": "assets/assets/bar/gallery/imagens/licor-beirao-dose.webp",
+    "bytes": 12022,
+    "sha256": "f1546e069e76a8a91fbf15ebead729da85c1ad1d0aff204a2065692b74b6e4b2"
+  },
+  {
+    "path": "assets/assets/bar/gallery/imagens/licor-beirao-shot.webp",
+    "bytes": 10292,
+    "sha256": "977fd0fac5a31a0e32a0ea24b631d440a7f24c4aae1aac4e8a4683b2ac10e7e8"
   },
   {
     "path": "assets/assets/bar/gallery/imagens/licor-dose.webp",
@@ -492,7 +502,7 @@
   {
     "path": "flutter_bootstrap.js",
     "bytes": 9975,
-    "sha256": "3e4edd2186858425f03eda5bcac33ebef2808c1931597d746d49f6a7f603ddd7"
+    "sha256": "6a29d594861d954d217eab45ae448f28594fa691d746c6ed3bccbe52e7550d5c"
   },
   {
     "path": "flutter_service_worker.js",
@@ -526,8 +536,8 @@
   },
   {
     "path": "main.dart.js",
-    "bytes": 7620100,
-    "sha256": "b97e28d6bfadb85bd8647e3cb451920fbec953b360a4707d25b4f100964afa63"
+    "bytes": 7621059,
+    "sha256": "f57071aae1fc57a707b66200a89db6b886f4eea5dedb2e01c629a0952e8b7360"
   },
   {
     "path": "manifest-teste.json",

@@ -369,6 +369,18 @@
       "category": "Cocktails e doses",
       "file": "imagens/amendoa-amarga.webp",
       "bytes": 13354
+    },
+    {
+      "name": "Licor Beirão · dose",
+      "category": "Cocktails e doses",
+      "file": "imagens/licor-beirao-dose.webp",
+      "bytes": 12022
+    },
+    {
+      "name": "Licor Beirão · shot",
+      "category": "Cocktails e doses",
+      "file": "imagens/licor-beirao-shot.webp",
+      "bytes": 10292
     }
   ]
 }
