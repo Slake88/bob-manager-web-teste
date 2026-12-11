@@ -1,0 +1,374 @@
+{
+  "format": "WebP",
+  "width": 256,
+  "height": 256,
+  "transparent": true,
+  "products": [
+    {
+      "name": "Sagres Mini 25 cl",
+      "category": "Cervejas",
+      "file": "imagens/sagres-mini-25-cl.webp",
+      "bytes": 10074
+    },
+    {
+      "name": "Super Bock Mini 25 cl",
+      "category": "Cervejas",
+      "file": "imagens/super-bock-mini-25-cl.webp",
+      "bytes": 9762
+    },
+    {
+      "name": "Sagres Preta Mini",
+      "category": "Cervejas",
+      "file": "imagens/sagres-preta-mini.webp",
+      "bytes": 9546
+    },
+    {
+      "name": "Super Bock Stout Mini",
+      "category": "Cervejas",
+      "file": "imagens/super-bock-stout-mini.webp",
+      "bytes": 9894
+    },
+    {
+      "name": "Heineken 0.0",
+      "category": "Cervejas",
+      "file": "imagens/heineken-0-0.webp",
+      "bytes": 9896
+    },
+    {
+      "name": "Cerveja à pressão · copo pequeno",
+      "category": "Cervejas",
+      "file": "imagens/cerveja-a-pressao-copo-pequeno.webp",
+      "bytes": 9248
+    },
+    {
+      "name": "Cerveja à pressão · copo grande",
+      "category": "Cervejas",
+      "file": "imagens/cerveja-a-pressao-copo-grande.webp",
+      "bytes": 11774
+    },
+    {
+      "name": "Coca-Cola Original · lata",
+      "category": "Refrigerantes",
+      "file": "imagens/coca-cola-original-lata.webp",
+      "bytes": 14908
+    },
+    {
+      "name": "Coca-Cola Zero · lata",
+      "category": "Refrigerantes",
+      "file": "imagens/coca-cola-zero-lata.webp",
+      "bytes": 13596
+    },
+    {
+      "name": "7UP · lata",
+      "category": "Refrigerantes",
+      "file": "imagens/7up-lata.webp",
+      "bytes": 13144
+    },
+    {
+      "name": "Sprite · lata",
+      "category": "Refrigerantes",
+      "file": "imagens/sprite-lata.webp",
+      "bytes": 14374
+    },
+    {
+      "name": "Lipton Limão · lata",
+      "category": "Refrigerantes",
+      "file": "imagens/lipton-limao-lata.webp",
+      "bytes": 15928
+    },
+    {
+      "name": "Lipton Pêssego · lata",
+      "category": "Refrigerantes",
+      "file": "imagens/lipton-pessego-lata.webp",
+      "bytes": 15522
+    },
+    {
+      "name": "Lipton Manga · lata",
+      "category": "Refrigerantes",
+      "file": "imagens/lipton-manga-lata.webp",
+      "bytes": 15210
+    },
+    {
+      "name": "Sumol Ananás · lata",
+      "category": "Refrigerantes",
+      "file": "imagens/sumol-ananas-lata.webp",
+      "bytes": 15674
+    },
+    {
+      "name": "Sumol Laranja · lata",
+      "category": "Refrigerantes",
+      "file": "imagens/sumol-laranja-lata.webp",
+      "bytes": 15208
+    },
+    {
+      "name": "Lipton Limão · copo",
+      "category": "Sumos e águas",
+      "file": "imagens/lipton-limao-copo.webp",
+      "bytes": 14374
+    },
+    {
+      "name": "Lipton Pêssego · copo",
+      "category": "Sumos e águas",
+      "file": "imagens/lipton-pessego-copo.webp",
+      "bytes": 14194
+    },
+    {
+      "name": "Lipton Manga · copo",
+      "category": "Sumos e águas",
+      "file": "imagens/lipton-manga-copo.webp",
+      "bytes": 14040
+    },
+    {
+      "name": "Sumol Ananás · copo",
+      "category": "Sumos e águas",
+      "file": "imagens/sumol-ananas-copo.webp",
+      "bytes": 14550
+    },
+    {
+      "name": "Sumol Laranja · copo",
+      "category": "Sumos e águas",
+      "file": "imagens/sumol-laranja-copo.webp",
+      "bytes": 15184
+    },
+    {
+      "name": "Água lisa · plástico",
+      "category": "Sumos e águas",
+      "file": "imagens/agua-lisa-plastico.webp",
+      "bytes": 9360
+    },
+    {
+      "name": "Água com gás · vidro verde",
+      "category": "Sumos e águas",
+      "file": "imagens/agua-com-gas-vidro-verde.webp",
+      "bytes": 8492
+    },
+    {
+      "name": "Água tónica · garrafa",
+      "category": "Sumos e águas",
+      "file": "imagens/agua-tonica-garrafa.webp",
+      "bytes": 8222
+    },
+    {
+      "name": "Água tónica · copo",
+      "category": "Sumos e águas",
+      "file": "imagens/agua-tonica-copo.webp",
+      "bytes": 14788
+    },
+    {
+      "name": "Vinho tinto · garrafa",
+      "category": "Vinhos",
+      "file": "imagens/vinho-tinto-garrafa.webp",
+      "bytes": 5844
+    },
+    {
+      "name": "Vinho tinto · jarro",
+      "category": "Vinhos",
+      "file": "imagens/vinho-tinto-jarro.webp",
+      "bytes": 13238
+    },
+    {
+      "name": "Vinho tinto · copo",
+      "category": "Vinhos",
+      "file": "imagens/vinho-tinto-copo.webp",
+      "bytes": 8038
+    },
+    {
+      "name": "Vinho branco · garrafa",
+      "category": "Vinhos",
+      "file": "imagens/vinho-branco-garrafa.webp",
+      "bytes": 6716
+    },
+    {
+      "name": "Vinho branco · jarro",
+      "category": "Vinhos",
+      "file": "imagens/vinho-branco-jarro.webp",
+      "bytes": 13384
+    },
+    {
+      "name": "Vinho branco · copo",
+      "category": "Vinhos",
+      "file": "imagens/vinho-branco-copo.webp",
+      "bytes": 8164
+    },
+    {
+      "name": "Vinho rosé · garrafa",
+      "category": "Vinhos",
+      "file": "imagens/vinho-rose-garrafa.webp",
+      "bytes": 6384
+    },
+    {
+      "name": "Vinho rosé · jarro",
+      "category": "Vinhos",
+      "file": "imagens/vinho-rose-jarro.webp",
+      "bytes": 13456
+    },
+    {
+      "name": "Vinho rosé · copo",
+      "category": "Vinhos",
+      "file": "imagens/vinho-rose-copo.webp",
+      "bytes": 8130
+    },
+    {
+      "name": "Jack Daniel’s Old No. 7 · dose",
+      "category": "Jack Daniel’s",
+      "file": "imagens/jack-daniels-old-no-7-dose.webp",
+      "bytes": 12212
+    },
+    {
+      "name": "Jack Daniel’s Old No. 7 · shot",
+      "category": "Jack Daniel’s",
+      "file": "imagens/jack-daniels-old-no-7-shot.webp",
+      "bytes": 10902
+    },
+    {
+      "name": "Jack Daniel’s Honey · dose",
+      "category": "Jack Daniel’s",
+      "file": "imagens/jack-daniels-honey-dose.webp",
+      "bytes": 12516
+    },
+    {
+      "name": "Jack Daniel’s Honey · shot",
+      "category": "Jack Daniel’s",
+      "file": "imagens/jack-daniels-honey-shot.webp",
+      "bytes": 11016
+    },
+    {
+      "name": "Jack Daniel’s Fire · dose",
+      "category": "Jack Daniel’s",
+      "file": "imagens/jack-daniels-fire-dose.webp",
+      "bytes": 12528
+    },
+    {
+      "name": "Jack Daniel’s Fire · shot",
+      "category": "Jack Daniel’s",
+      "file": "imagens/jack-daniels-fire-shot.webp",
+      "bytes": 11132
+    },
+    {
+      "name": "Gin tónico",
+      "category": "Cocktails e doses",
+      "file": "imagens/gin-tonico.webp",
+      "bytes": 14388
+    },
+    {
+      "name": "Caipirinha",
+      "category": "Cocktails e doses",
+      "file": "imagens/caipirinha.webp",
+      "bytes": 18674
+    },
+    {
+      "name": "Mojito",
+      "category": "Cocktails e doses",
+      "file": "imagens/mojito.webp",
+      "bytes": 14062
+    },
+    {
+      "name": "Cuba Libre",
+      "category": "Cocktails e doses",
+      "file": "imagens/cuba-libre.webp",
+      "bytes": 16004
+    },
+    {
+      "name": "Whiskey com cola",
+      "category": "Cocktails e doses",
+      "file": "imagens/whiskey-com-cola.webp",
+      "bytes": 15896
+    },
+    {
+      "name": "Vodka · dose",
+      "category": "Cocktails e doses",
+      "file": "imagens/vodka-dose.webp",
+      "bytes": 20296
+    },
+    {
+      "name": "Licor · dose",
+      "category": "Cocktails e doses",
+      "file": "imagens/licor-dose.webp",
+      "bytes": 6938
+    },
+    {
+      "name": "Shot genérico escuro",
+      "category": "Cocktails e doses",
+      "file": "imagens/shot-generico-escuro.webp",
+      "bytes": 12536
+    },
+    {
+      "name": "Bebida energética · lata genérica",
+      "category": "Cocktails e doses",
+      "file": "imagens/bebida-energetica-lata-generica.webp",
+      "bytes": 10964
+    },
+    {
+      "name": "Sidra · garrafa genérica",
+      "category": "Sidra, sangria e comida",
+      "file": "imagens/sidra-garrafa-generica.webp",
+      "bytes": 8762
+    },
+    {
+      "name": "Sangria · copo",
+      "category": "Sidra, sangria e comida",
+      "file": "imagens/sangria-copo.webp",
+      "bytes": 17872
+    },
+    {
+      "name": "Sangria · jarro",
+      "category": "Sidra, sangria e comida",
+      "file": "imagens/sangria-jarro.webp",
+      "bytes": 17062
+    },
+    {
+      "name": "Jantares · prato genérico",
+      "category": "Sidra, sangria e comida",
+      "file": "imagens/jantares-prato-generico.webp",
+      "bytes": 15728
+    },
+    {
+      "name": "Sandes",
+      "category": "Sidra, sangria e comida",
+      "file": "imagens/sandes.webp",
+      "bytes": 16538
+    },
+    {
+      "name": "Petiscos",
+      "category": "Sidra, sangria e comida",
+      "file": "imagens/petiscos.webp",
+      "bytes": 13988
+    },
+    {
+      "name": "Fanta Laranja · lata",
+      "category": "Refrigerantes",
+      "file": "imagens/fanta-laranja-lata.webp",
+      "bytes": 14376
+    },
+    {
+      "name": "Fanta Limão · lata",
+      "category": "Refrigerantes",
+      "file": "imagens/fanta-limao-lata.webp",
+      "bytes": 13678
+    },
+    {
+      "name": "Hambúrguer",
+      "category": "Comida",
+      "file": "imagens/hamburguer.webp",
+      "bytes": 20976
+    },
+    {
+      "name": "Batatas fritas · pacote",
+      "category": "Comida",
+      "file": "imagens/batatas-fritas-pacote.webp",
+      "bytes": 16456
+    },
+    {
+      "name": "Medronho",
+      "category": "Cocktails e doses",
+      "file": "imagens/medronho.webp",
+      "bytes": 11550
+    },
+    {
+      "name": "Amêndoa amarga",
+      "category": "Cocktails e doses",
+      "file": "imagens/amendoa-amarga.webp",
+      "bytes": 13354
+    }
+  ]
+}
