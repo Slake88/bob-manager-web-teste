@@ -376,8 +376,8 @@
   },
   {
     "path": "assets/fonts/MaterialIcons-Regular.otf",
-    "bytes": 42312,
-    "sha256": "890b1cd4cfbd0dca39e8cbf987bbc8dc6b945869cc8e7535d498d0230b4f9005"
+    "bytes": 42412,
+    "sha256": "dbd2be8dcd574489a80abe5a930fbad0aa0de240ad8c6e14289edd4a34052b5e"
   },
   {
     "path": "assets/NOTICES",
@@ -497,7 +497,7 @@
   {
     "path": "flutter_bootstrap.js",
     "bytes": 9975,
-    "sha256": "97615241b1d8e57b0efabfa6a2d5d64fd785ad5e99cf7a593ab8974cdb2de035"
+    "sha256": "389fcca28b8c500b03b89ee7e62a6039d91b451a5b60cf2a34ca7ebd02a716cd"
   },
   {
     "path": "flutter_service_worker.js",
@@ -536,8 +536,8 @@
   },
   {
     "path": "main.dart.js",
-    "bytes": 7655180,
-    "sha256": "b4533788dfb3547613fb730e2ea171266527db8d2f93ca3ba677fd3302fafc29"
+    "bytes": 7660677,
+    "sha256": "fcb7c5f80c72fbb078ce01e411eb656136fb08c0aec634ebe779797193d7a41d"
   },
   {
     "path": "manifest-teste.json",
