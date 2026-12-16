@@ -381,8 +381,8 @@
   },
   {
     "path": "assets/fonts/MaterialIcons-Regular.otf",
-    "bytes": 42360,
-    "sha256": "be19c47fb869ac0af0f9053008e7fede1149149ffb6e6903a99ae030df2823c8"
+    "bytes": 41956,
+    "sha256": "38c61f072ebff3e488eb873b7802eb0a0a506d9c5dee112b57c34291acd8f600"
   },
   {
     "path": "assets/packages/cupertino_icons/assets/CupertinoIcons.ttf",
@@ -501,8 +501,8 @@
   },
   {
     "path": "flutter_bootstrap.js",
-    "bytes": 9974,
-    "sha256": "36923b3c18b5b3ac449c2d8ce06f7257723955ea7dfb3b70c44b5b003d11397f"
+    "bytes": 9975,
+    "sha256": "9248c4c045a1a7cd4768cdf2f4777d91c6935fd75a9c0c6ed0304d4146913f07"
   },
   {
     "path": "flutter_service_worker.js",
@@ -536,8 +536,8 @@
   },
   {
     "path": "main.dart.js",
-    "bytes": 7726710,
-    "sha256": "65be13bb844f951072886a522301730833e943c3b67ea77a17d5a7bc43ce8aa1"
+    "bytes": 7733628,
+    "sha256": "f35afa84b9c266049cefecaf79c4c228d0d88f54692bc33e4b060cdf78273209"
   },
   {
     "path": "manifest-teste.json",
