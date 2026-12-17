@@ -10,6 +10,9 @@ const testeProject = 'vgjwghzypumtxvbuhwwl';
 const realProject = 'oeqnncnyonvgtqqhdeth';
 const testeKeySHA = 'a792cec019c404962c33fcc5a8d0f10ed6b9eab9734a6480cc8de84ad8e52f4c';
 const marker = '.last_build_id';
+// Compatibilidade exclusivamente para reversão ao ponto publicado e aprovado.
+const rollbackManifest = 'web-teste-20261216-227cedc5.sha256';
+const rollbackHash = '6899de3c6d6549baf910b4d256455e4f5e136e9c118d41efebc278d23f22b87b';
 const hash = data => createHash('sha256').update(data).digest('hex');
 
 function canonical(file) {
@@ -59,9 +62,13 @@ export function preparePages({root, approvedCommit, workflowCommit, manifestName
     canonicalNames.add(path.toLowerCase());
     approved.set(path, digest);
   }
-  for (const path of ['CNAME', 'index.html', 'flutter_bootstrap.js', 'main.dart.js', 'manifest-teste.json']) {
+  const rollback = manifestName === rollbackManifest && manifestHash === rollbackHash;
+  for (const path of ['CNAME', 'index.html', 'flutter_bootstrap.js', 'main.dart.js', 'manifest.json']) {
     assert.ok(approved.has(path), 'Ficheiro essencial ausente do manifesto: ' + path);
   }
+
+  assert.equal(approved.has('manifest-teste.json'), rollback,
+    'Manifesto alternativo permitido apenas para o ponto de reversão aprovado.');
 
   const inventory = JSON.parse(regularFile(root, '.github/rc1-files.json').toString('utf8'));
   assert.ok(Array.isArray(inventory) && inventory.length === approved.size - 1,
@@ -85,8 +92,34 @@ export function preparePages({root, approvedCommit, workflowCommit, manifestName
   assert.equal(hash(cname), approved.get('CNAME'), 'SHA-256 do CNAME difere do manifesto.');
   assert.equal(cname.toString('utf8').trim(), domain, 'CNAME incorreto para BOB TESTE.');
   const index = files.get('index.html').toString('utf8');
-  assert.ok(index.includes('<base href="/">') && index.includes(domain) && index.includes('manifest-teste.json'),
-    'A raiz e o manifesto PWA TESTE devem estar configurados no index.');
+  assert.ok(index.includes('<base href="/">'), 'A raiz deve estar configurada no index.');
+  if (rollback) {
+    assert.ok(index.includes(domain) && index.includes('manifest-teste.json'),
+      'Identidade do ponto de reversão divergente.');
+    const legacy = JSON.parse(files.get('manifest-teste.json').toString('utf8'));
+    assert.equal(legacy.name, 'BOB TESTE');
+    assert.equal(legacy.short_name, 'BOB TESTE');
+  } else {
+    const pwa = JSON.parse(files.get('manifest.json').toString('utf8'));
+    assert.equal(pwa.name, 'BOB TESTE', 'Nome PWA TESTE incorreto.');
+    assert.equal(pwa.short_name, 'BOB TESTE', 'Nome curto PWA TESTE incorreto.');
+    assert.deepEqual(index.match(/<title>[^<]*<\/title>/g), ['<title>BOB TESTE</title>'],
+      'Título HTML TESTE incorreto.');
+    assert.deepEqual(index.match(/<meta name="apple-mobile-web-app-title" content="[^"]*">/g),
+      ['<meta name="apple-mobile-web-app-title" content="BOB TESTE">'],
+      'Título Apple TESTE incorreto.');
+    assert.deepEqual(index.match(/<link\b[^>]*\brel=["']manifest["'][^>]*>/gi),
+      ['<link rel="manifest" href="manifest.json">'], 'Ligação PWA TESTE incorreta.');
+    assert.ok(!index.includes('BOB Manager') && !index.includes('location.hostname')
+      && !index.includes('manifest-teste.json'), 'Referência PWA cruzada no HTML.');
+    assert.ok(!files.get('flutter_service_worker.js')?.toString('utf8').includes('manifest-teste.json'),
+      'Manifesto alternativo no cache PWA.');
+    assert.ok(Array.isArray(pwa.icons) && pwa.icons.length > 0, 'Ícones PWA ausentes.');
+    for (const icon of pwa.icons) {
+      assert.ok(/^icons\/[A-Za-z0-9._-]+\.png$/.test(icon.src) && files.has(icon.src),
+        'Ícone PWA inválido ou ausente.');
+    }
+  }
   const bundle = files.get('main.dart.js').toString('utf8');
   assert.ok(bundle.includes('https://' + testeProject + '.supabase.co') && !bundle.includes(realProject),
     'Backend incorreto ou referência cruzada de REAL.');
@@ -116,3 +149,4 @@ if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1]
   });
   console.log(`BOB TESTE: ${result.approved} caminhos aprovados, ${result.staged} ficheiros preparados.`);
 }
+

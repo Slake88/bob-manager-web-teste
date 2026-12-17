@@ -11,6 +11,8 @@ import tarfile
 
 MARKER = ".last_build_id"
 NOJEKYLL = ".nojekyll"
+ROLLBACK_MANIFEST = "web-teste-20261216-227cedc5.sha256"
+ROLLBACK_HASH = "6899de3c6d6549baf910b4d256455e4f5e136e9c118d41efebc278d23f22b87b"
 
 
 def require(condition, message):
@@ -47,7 +49,10 @@ def approved_files(manifest, checksum):
         seen.add(name.casefold())
         records[name] = expected
     require({"CNAME", "index.html", "main.dart.js", "flutter_bootstrap.js",
-             "manifest-teste.json"} <= records.keys(), "Ficheiro essencial ausente do manifesto.")
+             "manifest.json"} <= records.keys(), "Ficheiro essencial ausente do manifesto.")
+    rollback = manifest.name == ROLLBACK_MANIFEST and checksum == ROLLBACK_HASH
+    require(("manifest-teste.json" in records) == rollback,
+            "Manifesto alternativo permitido apenas para o ponto de reversão aprovado.")
     records.pop(MARKER, None)
     records[NOJEKYLL] = digest(b"")
     return records
@@ -178,3 +183,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+
