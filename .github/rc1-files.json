@@ -502,7 +502,7 @@
   {
     "path": "flutter_bootstrap.js",
     "bytes": 9975,
-    "sha256": "35d9df1c193e47eaab18b67d0ff8c1427924205d28290d702b53945467050f2a"
+    "sha256": "0a9710f5aea49cecee0a1b069482b283fab68fab55f7cb1ad850fc6f589bc0fc"
   },
   {
     "path": "flutter_service_worker.js",
@@ -536,8 +536,8 @@
   },
   {
     "path": "main.dart.js",
-    "bytes": 7765666,
-    "sha256": "e3f75ed8e6fcafd612b03809f5d2ac2d36b9da66278d9e0adb59d80fcae0e4fc"
+    "bytes": 7776511,
+    "sha256": "201adefa443fb2bfb9549dd8a15745053fb4e7b4f292060f29394c04819cbc79"
   },
   {
     "path": "manifest.json",
