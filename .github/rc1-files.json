@@ -1,552 +1,552 @@
 [
   {
     "path": ".last_build_id",
-    "bytes": 32,
-    "sha256": "a854863ec6606eb76fa11e323bd1fc5bfb7629ed87b4684dae461ca8b7333199"
+    "sha256": "a854863ec6606eb76fa11e323bd1fc5bfb7629ed87b4684dae461ca8b7333199",
+    "bytes": 32
   },
   {
     "path": "assets/AssetManifest.bin",
-    "bytes": 7884,
-    "sha256": "6771c59dae04991b092912d3681fb97e466061e27d047a240b8a735c241715cd"
+    "sha256": "6771c59dae04991b092912d3681fb97e466061e27d047a240b8a735c241715cd",
+    "bytes": 7884
   },
   {
     "path": "assets/AssetManifest.bin.json",
-    "bytes": 10514,
-    "sha256": "7d1c10d44593718e792bd1304ee35ae925e9bb80262f26b736a5c1232f444b3c"
+    "sha256": "7d1c10d44593718e792bd1304ee35ae925e9bb80262f26b736a5c1232f444b3c",
+    "bytes": 10514
   },
   {
     "path": "assets/FontManifest.json",
-    "bytes": 208,
-    "sha256": "cd7e03645bc44b2dd47b7cb626f51c4ecbf55a197ab77241628b47ac165fbe21"
+    "sha256": "cd7e03645bc44b2dd47b7cb626f51c4ecbf55a197ab77241628b47ac165fbe21",
+    "bytes": 208
   },
   {
     "path": "assets/NOTICES",
-    "bytes": 1428448,
-    "sha256": "32ed5a8c3de8244ae901eff5e120ca699f20e594b97847cec189c7b46eadc7e7"
+    "sha256": "32ed5a8c3de8244ae901eff5e120ca699f20e594b97847cec189c7b46eadc7e7",
+    "bytes": 1428448
   },
   {
     "path": "assets/assets/bar/account_card.jpg",
-    "bytes": 24473,
-    "sha256": "ce9e834b29346786036aa4e9a9478bfd93dd653a4e4d0d3bb3ac737d730eb23d"
+    "sha256": "ce9e834b29346786036aa4e9a9478bfd93dd653a4e4d0d3bb3ac737d730eb23d",
+    "bytes": 24473
   },
   {
     "path": "assets/assets/bar/drinks/agua.webp",
-    "bytes": 95302,
-    "sha256": "e43910423cb89cbb68bbd6deb069bcfb77c31b9c226de54e2559dbbd8f8b1354"
+    "sha256": "e43910423cb89cbb68bbd6deb069bcfb77c31b9c226de54e2559dbbd8f8b1354",
+    "bytes": 95302
   },
   {
     "path": "assets/assets/bar/drinks/cerveja.webp",
-    "bytes": 116934,
-    "sha256": "5e166f7149a2d86a716a5fa5c7066e254ae7602abb16ae1341833b8b16d30de3"
+    "sha256": "5e166f7149a2d86a716a5fa5c7066e254ae7602abb16ae1341833b8b16d30de3",
+    "bytes": 116934
   },
   {
     "path": "assets/assets/bar/drinks/destilado.webp",
-    "bytes": 174040,
-    "sha256": "fd0d5a378799fa9ae39d1c7887b57466b99feb4570ce112e2f5362fedcd63c69"
+    "sha256": "fd0d5a378799fa9ae39d1c7887b57466b99feb4570ce112e2f5362fedcd63c69",
+    "bytes": 174040
   },
   {
     "path": "assets/assets/bar/drinks/sumo.webp",
-    "bytes": 79742,
-    "sha256": "9b2ffaba96e0c6b3aa8f1a4495c3981f702d295ea11d1dffeb418ec26c6c80b2"
+    "sha256": "9b2ffaba96e0c6b3aa8f1a4495c3981f702d295ea11d1dffeb418ec26c6c80b2",
+    "bytes": 79742
   },
   {
     "path": "assets/assets/bar/drinks/vinho.webp",
-    "bytes": 56186,
-    "sha256": "537d50539b16139d8c773981b8267102fd0ff21bb8a1d2e074318a276c4766ab"
+    "sha256": "537d50539b16139d8c773981b8267102fd0ff21bb8a1d2e074318a276c4766ab",
+    "bytes": 56186
   },
   {
     "path": "assets/assets/bar/gallery/catalogo.json",
-    "bytes": 9905,
-    "sha256": "b040ffb0046f6130d14b50d201ec3ad3b3fda5136c2895a837311527efebf56c"
+    "sha256": "b040ffb0046f6130d14b50d201ec3ad3b3fda5136c2895a837311527efebf56c",
+    "bytes": 9905
   },
   {
     "path": "assets/assets/bar/gallery/imagens/7up-lata.webp",
-    "bytes": 13144,
-    "sha256": "2d46cb172c2f2addab687193ee75694401bcb0abdf18e90cb34e15b218c5d3d7"
+    "sha256": "2d46cb172c2f2addab687193ee75694401bcb0abdf18e90cb34e15b218c5d3d7",
+    "bytes": 13144
   },
   {
     "path": "assets/assets/bar/gallery/imagens/agua-com-gas-vidro-verde.webp",
-    "bytes": 8492,
-    "sha256": "cc724fe900db1ab12dbd9a866dc2128b134c3520de7ce24208c7f3111bc55d6f"
+    "sha256": "cc724fe900db1ab12dbd9a866dc2128b134c3520de7ce24208c7f3111bc55d6f",
+    "bytes": 8492
   },
   {
     "path": "assets/assets/bar/gallery/imagens/agua-lisa-plastico.webp",
-    "bytes": 9360,
-    "sha256": "1a2833e19b16284614057a4dae081925c626949467b94a4eb9d82e8a22731e69"
+    "sha256": "1a2833e19b16284614057a4dae081925c626949467b94a4eb9d82e8a22731e69",
+    "bytes": 9360
   },
   {
     "path": "assets/assets/bar/gallery/imagens/agua-tonica-copo.webp",
-    "bytes": 14788,
-    "sha256": "f14a83b269809324c5701a1694701825b660eed0c14a665765fd4500fddffc1f"
+    "sha256": "f14a83b269809324c5701a1694701825b660eed0c14a665765fd4500fddffc1f",
+    "bytes": 14788
   },
   {
     "path": "assets/assets/bar/gallery/imagens/agua-tonica-garrafa.webp",
-    "bytes": 8222,
-    "sha256": "6993964d4027e92279fb3bf5ed95b2c40381ceb5ff3327c8d7d3e21d4fdb9b7a"
+    "sha256": "6993964d4027e92279fb3bf5ed95b2c40381ceb5ff3327c8d7d3e21d4fdb9b7a",
+    "bytes": 8222
   },
   {
     "path": "assets/assets/bar/gallery/imagens/amendoa-amarga.webp",
-    "bytes": 13354,
-    "sha256": "78677f1776ebd333fe8f6a1c103bc6bde64889b629cdbde959b59696afe5e862"
+    "sha256": "78677f1776ebd333fe8f6a1c103bc6bde64889b629cdbde959b59696afe5e862",
+    "bytes": 13354
   },
   {
     "path": "assets/assets/bar/gallery/imagens/batatas-fritas-pacote.webp",
-    "bytes": 16456,
-    "sha256": "c8a5b0218843c97b3e53f79a4604b4064e0c50570189032f697400b9b87d2416"
+    "sha256": "c8a5b0218843c97b3e53f79a4604b4064e0c50570189032f697400b9b87d2416",
+    "bytes": 16456
   },
   {
     "path": "assets/assets/bar/gallery/imagens/bebida-energetica-lata-generica.webp",
-    "bytes": 10964,
-    "sha256": "6921056e1ee28c0ec74706e1612d13b541fc04d4b4fd0a36cea558fb28f15fbf"
+    "sha256": "6921056e1ee28c0ec74706e1612d13b541fc04d4b4fd0a36cea558fb28f15fbf",
+    "bytes": 10964
   },
   {
     "path": "assets/assets/bar/gallery/imagens/caipirinha.webp",
-    "bytes": 18674,
-    "sha256": "6d8e6cc24b99c7cbaceaba3acc1165d06a576917f80431c5c7d595d5ad065b7f"
+    "sha256": "6d8e6cc24b99c7cbaceaba3acc1165d06a576917f80431c5c7d595d5ad065b7f",
+    "bytes": 18674
   },
   {
     "path": "assets/assets/bar/gallery/imagens/cerveja-a-pressao-copo-grande.webp",
-    "bytes": 11774,
-    "sha256": "e76734594ba106be10991b00fbd503a7d6b1921e184518ce40f34f283ff408d7"
+    "sha256": "e76734594ba106be10991b00fbd503a7d6b1921e184518ce40f34f283ff408d7",
+    "bytes": 11774
   },
   {
     "path": "assets/assets/bar/gallery/imagens/cerveja-a-pressao-copo-pequeno.webp",
-    "bytes": 9248,
-    "sha256": "97265381e203694054368b1bf650afe292da88e61b7d7a1b5ec41a680d3f6ad9"
+    "sha256": "97265381e203694054368b1bf650afe292da88e61b7d7a1b5ec41a680d3f6ad9",
+    "bytes": 9248
   },
   {
     "path": "assets/assets/bar/gallery/imagens/coca-cola-original-lata.webp",
-    "bytes": 14908,
-    "sha256": "a8d049ca33bc1ba6f1c3643f6addea9c54669eac3ae1ed92f3d4a9c556f0da30"
+    "sha256": "a8d049ca33bc1ba6f1c3643f6addea9c54669eac3ae1ed92f3d4a9c556f0da30",
+    "bytes": 14908
   },
   {
     "path": "assets/assets/bar/gallery/imagens/coca-cola-zero-lata.webp",
-    "bytes": 13596,
-    "sha256": "0fd0060053fdbde6b5856ef58ee5dfb4e09a381ecae39d05135eee68df9e2c50"
+    "sha256": "0fd0060053fdbde6b5856ef58ee5dfb4e09a381ecae39d05135eee68df9e2c50",
+    "bytes": 13596
   },
   {
     "path": "assets/assets/bar/gallery/imagens/cuba-libre.webp",
-    "bytes": 16004,
-    "sha256": "66046fdad3340d9af5816c7e79b75e6f382d8af86be249c4a7d75800cde01a26"
+    "sha256": "66046fdad3340d9af5816c7e79b75e6f382d8af86be249c4a7d75800cde01a26",
+    "bytes": 16004
   },
   {
     "path": "assets/assets/bar/gallery/imagens/fanta-laranja-lata.webp",
-    "bytes": 14376,
-    "sha256": "296cdb1d7e1151506889c2eb7629f77928f14b5c372ecee73f325453214e54a4"
+    "sha256": "296cdb1d7e1151506889c2eb7629f77928f14b5c372ecee73f325453214e54a4",
+    "bytes": 14376
   },
   {
     "path": "assets/assets/bar/gallery/imagens/fanta-limao-lata.webp",
-    "bytes": 13678,
-    "sha256": "83b1dd80a96fea02d6864fbd54652ded3d46559fd9914630320ad643750052d5"
+    "sha256": "83b1dd80a96fea02d6864fbd54652ded3d46559fd9914630320ad643750052d5",
+    "bytes": 13678
   },
   {
     "path": "assets/assets/bar/gallery/imagens/gin-tonico.webp",
-    "bytes": 14388,
-    "sha256": "0f2f6769aaae7ad3e54be71eddef2fcead12e0a05dbfe3268d064271eba320f7"
+    "sha256": "0f2f6769aaae7ad3e54be71eddef2fcead12e0a05dbfe3268d064271eba320f7",
+    "bytes": 14388
   },
   {
     "path": "assets/assets/bar/gallery/imagens/hamburguer.webp",
-    "bytes": 20976,
-    "sha256": "41617b738f00bb021243dc99e5cb6aac2f1d5a39c30b5816ae5cd434f8ebbc84"
+    "sha256": "41617b738f00bb021243dc99e5cb6aac2f1d5a39c30b5816ae5cd434f8ebbc84",
+    "bytes": 20976
   },
   {
     "path": "assets/assets/bar/gallery/imagens/heineken-0-0.webp",
-    "bytes": 9896,
-    "sha256": "0388bc9fbae53a9080f3af31b110477abf263d27a27888009c98ff505eef8b01"
+    "sha256": "0388bc9fbae53a9080f3af31b110477abf263d27a27888009c98ff505eef8b01",
+    "bytes": 9896
   },
   {
     "path": "assets/assets/bar/gallery/imagens/jack-daniels-fire-dose.webp",
-    "bytes": 12528,
-    "sha256": "b21f4affd8a975beab11b7bf2099aefafadd8757e8cd530341dbcfcdd5546e81"
+    "sha256": "b21f4affd8a975beab11b7bf2099aefafadd8757e8cd530341dbcfcdd5546e81",
+    "bytes": 12528
   },
   {
     "path": "assets/assets/bar/gallery/imagens/jack-daniels-fire-shot.webp",
-    "bytes": 11132,
-    "sha256": "606bbf09d8df16a46180598328037bc1d949a59977db53e3f44b945a4d11bb59"
+    "sha256": "606bbf09d8df16a46180598328037bc1d949a59977db53e3f44b945a4d11bb59",
+    "bytes": 11132
   },
   {
     "path": "assets/assets/bar/gallery/imagens/jack-daniels-honey-dose.webp",
-    "bytes": 12516,
-    "sha256": "5a8ec91c798e3f26f532a8bad3913b4dc7b091262b63961946e9fb526ea9d851"
+    "sha256": "5a8ec91c798e3f26f532a8bad3913b4dc7b091262b63961946e9fb526ea9d851",
+    "bytes": 12516
   },
   {
     "path": "assets/assets/bar/gallery/imagens/jack-daniels-honey-shot.webp",
-    "bytes": 11016,
-    "sha256": "bc80dcba9e89e1c753fc139fd95947017b17ba5d340af24fb389a3b4dedb012b"
+    "sha256": "bc80dcba9e89e1c753fc139fd95947017b17ba5d340af24fb389a3b4dedb012b",
+    "bytes": 11016
   },
   {
     "path": "assets/assets/bar/gallery/imagens/jack-daniels-old-no-7-dose.webp",
-    "bytes": 12212,
-    "sha256": "7261806059a48c0831e7a104ab02ae2e9b90547d9f17220e2f1c2ccabd783817"
+    "sha256": "7261806059a48c0831e7a104ab02ae2e9b90547d9f17220e2f1c2ccabd783817",
+    "bytes": 12212
   },
   {
     "path": "assets/assets/bar/gallery/imagens/jack-daniels-old-no-7-shot.webp",
-    "bytes": 10902,
-    "sha256": "476e231964ad5678604b05628f6f5457d42fb702d6faa7d44f1c5c1af8d8955f"
+    "sha256": "476e231964ad5678604b05628f6f5457d42fb702d6faa7d44f1c5c1af8d8955f",
+    "bytes": 10902
   },
   {
     "path": "assets/assets/bar/gallery/imagens/jantares-prato-generico.webp",
-    "bytes": 15728,
-    "sha256": "a365f5206a47a06e0619b17a85baff2a4dcb8213ab49c360805f417ad248d3fa"
+    "sha256": "a365f5206a47a06e0619b17a85baff2a4dcb8213ab49c360805f417ad248d3fa",
+    "bytes": 15728
   },
   {
     "path": "assets/assets/bar/gallery/imagens/licor-beirao-dose.webp",
-    "bytes": 12022,
-    "sha256": "f1546e069e76a8a91fbf15ebead729da85c1ad1d0aff204a2065692b74b6e4b2"
+    "sha256": "f1546e069e76a8a91fbf15ebead729da85c1ad1d0aff204a2065692b74b6e4b2",
+    "bytes": 12022
   },
   {
     "path": "assets/assets/bar/gallery/imagens/licor-beirao-shot.webp",
-    "bytes": 10292,
-    "sha256": "977fd0fac5a31a0e32a0ea24b631d440a7f24c4aae1aac4e8a4683b2ac10e7e8"
+    "sha256": "977fd0fac5a31a0e32a0ea24b631d440a7f24c4aae1aac4e8a4683b2ac10e7e8",
+    "bytes": 10292
   },
   {
     "path": "assets/assets/bar/gallery/imagens/licor-dose.webp",
-    "bytes": 6938,
-    "sha256": "663a552868f2a9a3882ea173402b56a00a02f9db31933af58d88db1f98c2a481"
+    "sha256": "663a552868f2a9a3882ea173402b56a00a02f9db31933af58d88db1f98c2a481",
+    "bytes": 6938
   },
   {
     "path": "assets/assets/bar/gallery/imagens/lipton-limao-copo.webp",
-    "bytes": 14374,
-    "sha256": "43cd099b1360f76d8a5713488a5fbfc1b35258d5800d42b4bdd7bad8aca530d6"
+    "sha256": "43cd099b1360f76d8a5713488a5fbfc1b35258d5800d42b4bdd7bad8aca530d6",
+    "bytes": 14374
   },
   {
     "path": "assets/assets/bar/gallery/imagens/lipton-limao-lata.webp",
-    "bytes": 15928,
-    "sha256": "7a769e6ea4dd00784e136722df762835b803b667d4c47826e413d7902cea2af0"
+    "sha256": "7a769e6ea4dd00784e136722df762835b803b667d4c47826e413d7902cea2af0",
+    "bytes": 15928
   },
   {
     "path": "assets/assets/bar/gallery/imagens/lipton-manga-copo.webp",
-    "bytes": 14040,
-    "sha256": "b10b9127df174d95bb6d54afa7633ae08b3deab992f903a27c837f1e4c3acd4c"
+    "sha256": "b10b9127df174d95bb6d54afa7633ae08b3deab992f903a27c837f1e4c3acd4c",
+    "bytes": 14040
   },
   {
     "path": "assets/assets/bar/gallery/imagens/lipton-manga-lata.webp",
-    "bytes": 15210,
-    "sha256": "956fe9f669d2b6564267c4db74d3014d207bf4a54f9ec0ace803e2e51b6cdc9f"
+    "sha256": "956fe9f669d2b6564267c4db74d3014d207bf4a54f9ec0ace803e2e51b6cdc9f",
+    "bytes": 15210
   },
   {
     "path": "assets/assets/bar/gallery/imagens/lipton-pessego-copo.webp",
-    "bytes": 14194,
-    "sha256": "0c6f567f95a1aa109ec7f4973d4f8b1b4cb69fdb3b9758e6cc3c8fb59452ad18"
+    "sha256": "0c6f567f95a1aa109ec7f4973d4f8b1b4cb69fdb3b9758e6cc3c8fb59452ad18",
+    "bytes": 14194
   },
   {
     "path": "assets/assets/bar/gallery/imagens/lipton-pessego-lata.webp",
-    "bytes": 15522,
-    "sha256": "6c37e81c2e0e72ee38707d1adaaa22d0517718c320e8d92888cccc14c0ef4a1f"
+    "sha256": "6c37e81c2e0e72ee38707d1adaaa22d0517718c320e8d92888cccc14c0ef4a1f",
+    "bytes": 15522
   },
   {
     "path": "assets/assets/bar/gallery/imagens/medronho.webp",
-    "bytes": 11550,
-    "sha256": "367a670aff57ed416d0bcd8c87aaedde190aa15b6dcccee74eeceef726db0781"
+    "sha256": "367a670aff57ed416d0bcd8c87aaedde190aa15b6dcccee74eeceef726db0781",
+    "bytes": 11550
   },
   {
     "path": "assets/assets/bar/gallery/imagens/mojito.webp",
-    "bytes": 14062,
-    "sha256": "f3bb91c5136eacecb0afd106cdf895d7bd7bb23be148bb345e2c2dce29bb7ffb"
+    "sha256": "f3bb91c5136eacecb0afd106cdf895d7bd7bb23be148bb345e2c2dce29bb7ffb",
+    "bytes": 14062
   },
   {
     "path": "assets/assets/bar/gallery/imagens/petiscos.webp",
-    "bytes": 13988,
-    "sha256": "9ca28ea0d7a702e95511aa24e1d0540a94c0187b7825ef5e4292b26126fe81da"
+    "sha256": "9ca28ea0d7a702e95511aa24e1d0540a94c0187b7825ef5e4292b26126fe81da",
+    "bytes": 13988
   },
   {
     "path": "assets/assets/bar/gallery/imagens/sagres-mini-25-cl.webp",
-    "bytes": 10074,
-    "sha256": "b5418cfbdb016c908f3f41ef01ab8c8f8642bc3bc4edd9a7bf6ba9736ebb1406"
+    "sha256": "b5418cfbdb016c908f3f41ef01ab8c8f8642bc3bc4edd9a7bf6ba9736ebb1406",
+    "bytes": 10074
   },
   {
     "path": "assets/assets/bar/gallery/imagens/sagres-preta-mini.webp",
-    "bytes": 9546,
-    "sha256": "77285f7f9e08222c538a9169e24501e88611450397635c1a488e6c791b79b6e3"
+    "sha256": "77285f7f9e08222c538a9169e24501e88611450397635c1a488e6c791b79b6e3",
+    "bytes": 9546
   },
   {
     "path": "assets/assets/bar/gallery/imagens/sandes.webp",
-    "bytes": 16538,
-    "sha256": "ceb54dc9dbf5111708eb04a0b59fc24c636d8fb0ba68f38b43b8b04f23842bb7"
+    "sha256": "ceb54dc9dbf5111708eb04a0b59fc24c636d8fb0ba68f38b43b8b04f23842bb7",
+    "bytes": 16538
   },
   {
     "path": "assets/assets/bar/gallery/imagens/sangria-copo.webp",
-    "bytes": 17872,
-    "sha256": "1d0dff7e87a1157f1d677a07ab551352b952d11b3e0245184cd876766eb8c417"
+    "sha256": "1d0dff7e87a1157f1d677a07ab551352b952d11b3e0245184cd876766eb8c417",
+    "bytes": 17872
   },
   {
     "path": "assets/assets/bar/gallery/imagens/sangria-jarro.webp",
-    "bytes": 17062,
-    "sha256": "4aa89f632bf165508897ecff1b14a53ce7534785f10c12db64c434d0aaab6f3b"
+    "sha256": "4aa89f632bf165508897ecff1b14a53ce7534785f10c12db64c434d0aaab6f3b",
+    "bytes": 17062
   },
   {
     "path": "assets/assets/bar/gallery/imagens/shot-generico-escuro.webp",
-    "bytes": 12536,
-    "sha256": "9536371af54d8369e66db390512d63282154770058d750b5650a9a58ffdb6c4c"
+    "sha256": "9536371af54d8369e66db390512d63282154770058d750b5650a9a58ffdb6c4c",
+    "bytes": 12536
   },
   {
     "path": "assets/assets/bar/gallery/imagens/sidra-garrafa-generica.webp",
-    "bytes": 8762,
-    "sha256": "895e6f54f88650344ed3f146706bac1df0f5d8b3570dd3809cbb1f0d6c9924e0"
+    "sha256": "895e6f54f88650344ed3f146706bac1df0f5d8b3570dd3809cbb1f0d6c9924e0",
+    "bytes": 8762
   },
   {
     "path": "assets/assets/bar/gallery/imagens/sprite-lata.webp",
-    "bytes": 14374,
-    "sha256": "de4c7975e591d878eeaf0dc41f383affba38ee74ce9ee9c9a684be8af3a0984e"
+    "sha256": "de4c7975e591d878eeaf0dc41f383affba38ee74ce9ee9c9a684be8af3a0984e",
+    "bytes": 14374
   },
   {
     "path": "assets/assets/bar/gallery/imagens/sumol-ananas-copo.webp",
-    "bytes": 14550,
-    "sha256": "c6b828acbba2970924fccb519f5ba37c5687a07ae429a867c40b8d56025b64c2"
+    "sha256": "c6b828acbba2970924fccb519f5ba37c5687a07ae429a867c40b8d56025b64c2",
+    "bytes": 14550
   },
   {
     "path": "assets/assets/bar/gallery/imagens/sumol-ananas-lata.webp",
-    "bytes": 15674,
-    "sha256": "34759179bb65fe6c26239e8965559927dce32b20014789032d91c8c6c23f2eab"
+    "sha256": "34759179bb65fe6c26239e8965559927dce32b20014789032d91c8c6c23f2eab",
+    "bytes": 15674
   },
   {
     "path": "assets/assets/bar/gallery/imagens/sumol-laranja-copo.webp",
-    "bytes": 15184,
-    "sha256": "97a93e8a8c18035405e290d1f0423be0c3faf966ec571494564e9f4d7d9f7a59"
+    "sha256": "97a93e8a8c18035405e290d1f0423be0c3faf966ec571494564e9f4d7d9f7a59",
+    "bytes": 15184
   },
   {
     "path": "assets/assets/bar/gallery/imagens/sumol-laranja-lata.webp",
-    "bytes": 15208,
-    "sha256": "b7989f1d7c91913bd056d10ddd3b1159a176c4de5ff1e2f74282bd6c74f66190"
+    "sha256": "b7989f1d7c91913bd056d10ddd3b1159a176c4de5ff1e2f74282bd6c74f66190",
+    "bytes": 15208
   },
   {
     "path": "assets/assets/bar/gallery/imagens/super-bock-mini-25-cl.webp",
-    "bytes": 9762,
-    "sha256": "fb257a920d1ef58965c516551834294641edc77ccf25a147154ec482cd264eed"
+    "sha256": "fb257a920d1ef58965c516551834294641edc77ccf25a147154ec482cd264eed",
+    "bytes": 9762
   },
   {
     "path": "assets/assets/bar/gallery/imagens/super-bock-stout-mini.webp",
-    "bytes": 9894,
-    "sha256": "2afacbde374da486a4f3bdde113bcf19b02550306e210fa87ffc1a534348bf67"
+    "sha256": "2afacbde374da486a4f3bdde113bcf19b02550306e210fa87ffc1a534348bf67",
+    "bytes": 9894
   },
   {
     "path": "assets/assets/bar/gallery/imagens/vinho-branco-copo.webp",
-    "bytes": 8164,
-    "sha256": "aeaec745c5be2e63a5064507d0ab44cfe059d8df3b2b4f3b30d5493cccaeda49"
+    "sha256": "aeaec745c5be2e63a5064507d0ab44cfe059d8df3b2b4f3b30d5493cccaeda49",
+    "bytes": 8164
   },
   {
     "path": "assets/assets/bar/gallery/imagens/vinho-branco-garrafa.webp",
-    "bytes": 6716,
-    "sha256": "0fa9fcdd07fc002772ede76014e7a8483583df5462cfe560102798899c85b016"
+    "sha256": "0fa9fcdd07fc002772ede76014e7a8483583df5462cfe560102798899c85b016",
+    "bytes": 6716
   },
   {
     "path": "assets/assets/bar/gallery/imagens/vinho-branco-jarro.webp",
-    "bytes": 13384,
-    "sha256": "d761f3eef92bcc4ff1cd41560bfb5784fe612640ae433fe2d14607d7b9e023df"
+    "sha256": "d761f3eef92bcc4ff1cd41560bfb5784fe612640ae433fe2d14607d7b9e023df",
+    "bytes": 13384
   },
   {
     "path": "assets/assets/bar/gallery/imagens/vinho-rose-copo.webp",
-    "bytes": 8130,
-    "sha256": "de1f5431740a14a9f3808747a112b16e6a7b128cae7266474696de0d323775cd"
+    "sha256": "de1f5431740a14a9f3808747a112b16e6a7b128cae7266474696de0d323775cd",
+    "bytes": 8130
   },
   {
     "path": "assets/assets/bar/gallery/imagens/vinho-rose-garrafa.webp",
-    "bytes": 6384,
-    "sha256": "1e7ef638dd1b67012a82558947c7c201e6bb0d968df0bd06f0cc66a2c9e2d2f6"
+    "sha256": "1e7ef638dd1b67012a82558947c7c201e6bb0d968df0bd06f0cc66a2c9e2d2f6",
+    "bytes": 6384
   },
   {
     "path": "assets/assets/bar/gallery/imagens/vinho-rose-jarro.webp",
-    "bytes": 13456,
-    "sha256": "b835e8b44bb32cf8cb7fd36f9f3215b0372b16d4a3ee8995b3709f329ea0201f"
+    "sha256": "b835e8b44bb32cf8cb7fd36f9f3215b0372b16d4a3ee8995b3709f329ea0201f",
+    "bytes": 13456
   },
   {
     "path": "assets/assets/bar/gallery/imagens/vinho-tinto-copo.webp",
-    "bytes": 8038,
-    "sha256": "fcdd47929b1d3d4bc18d91d84637ff9f6faecc8f281618759e94c36c79743698"
+    "sha256": "fcdd47929b1d3d4bc18d91d84637ff9f6faecc8f281618759e94c36c79743698",
+    "bytes": 8038
   },
   {
     "path": "assets/assets/bar/gallery/imagens/vinho-tinto-garrafa.webp",
-    "bytes": 5844,
-    "sha256": "46ce89e0a5b63ea0559ec71f8201dc48aab7c935dfc6b9df447e57a12554ab3b"
+    "sha256": "46ce89e0a5b63ea0559ec71f8201dc48aab7c935dfc6b9df447e57a12554ab3b",
+    "bytes": 5844
   },
   {
     "path": "assets/assets/bar/gallery/imagens/vinho-tinto-jarro.webp",
-    "bytes": 13238,
-    "sha256": "2a981274b8f48fea9cd7e035d0393dccdc7deaff5437269c4f65c0c9341e67d4"
+    "sha256": "2a981274b8f48fea9cd7e035d0393dccdc7deaff5437269c4f65c0c9341e67d4",
+    "bytes": 13238
   },
   {
     "path": "assets/assets/bar/gallery/imagens/vodka-dose.webp",
-    "bytes": 20296,
-    "sha256": "30600f717030dc8d8e50e04ee906effdd24f1288ec770d5ee9ba3506745a39a8"
+    "sha256": "30600f717030dc8d8e50e04ee906effdd24f1288ec770d5ee9ba3506745a39a8",
+    "bytes": 20296
   },
   {
     "path": "assets/assets/bar/gallery/imagens/whiskey-com-cola.webp",
-    "bytes": 15896,
-    "sha256": "2193fd6463e9a47629e2ebe7766c00d9a73859ffb3f083981475629b89fa2123"
+    "sha256": "2193fd6463e9a47629e2ebe7766c00d9a73859ffb3f083981475629b89fa2123",
+    "bytes": 15896
   },
   {
     "path": "assets/assets/branding/bob_teste_launcher_source.png",
-    "bytes": 939023,
-    "sha256": "7b5f7338b824d57298539c407adbb24c3b20fed45fa36dd4999b4c271f1b8011"
+    "sha256": "7b5f7338b824d57298539c407adbb24c3b20fed45fa36dd4999b4c271f1b8011",
+    "bytes": 939023
   },
   {
     "path": "assets/fonts/MaterialIcons-Regular.otf",
-    "bytes": 41928,
-    "sha256": "dbbdd26ac24d4e3af6a57618d7617bf12ddf6ea2aee7e56acbd3e79693b29ae7"
+    "sha256": "47f738dbec0a20a41627e6ecdd67600bbb3b25ab2d30680d16a082e9c4ad0753",
+    "bytes": 42016
   },
   {
     "path": "assets/packages/cupertino_icons/assets/CupertinoIcons.ttf",
-    "bytes": 1472,
-    "sha256": "3d90c370aa4cf00dc57ee2b902f6652147c0f81e03e483df584a9c08b1687c9d"
+    "sha256": "3d90c370aa4cf00dc57ee2b902f6652147c0f81e03e483df584a9c08b1687c9d",
+    "bytes": 1472
   },
   {
     "path": "assets/shaders/ink_sparkle.frag",
-    "bytes": 8890,
-    "sha256": "2dca5ab93d4ec29e963f996f3916320ba60825e9537dfb149a68008c7a16b026"
+    "sha256": "2dca5ab93d4ec29e963f996f3916320ba60825e9537dfb149a68008c7a16b026",
+    "bytes": 8890
   },
   {
     "path": "assets/shaders/stretch_effect.frag",
-    "bytes": 6737,
-    "sha256": "ab412f07a5b9b50b67a885b24dbe16929738ae28630407d6490c924caf0a3220"
+    "sha256": "ab412f07a5b9b50b67a885b24dbe16929738ae28630407d6490c924caf0a3220",
+    "bytes": 6737
   },
   {
     "path": "canvaskit/canvaskit.js",
-    "bytes": 86859,
-    "sha256": "7361b744487f98262f77ac507006b3eae37830430048ab7811a626b79f34a52c"
+    "sha256": "7361b744487f98262f77ac507006b3eae37830430048ab7811a626b79f34a52c",
+    "bytes": 86859
   },
   {
     "path": "canvaskit/canvaskit.js.symbols",
-    "bytes": 1357066,
-    "sha256": "43dd0e78dfb29b1e3826c4ff987e9c5c982e51e1d28f40753f693f412dd1b298"
+    "sha256": "43dd0e78dfb29b1e3826c4ff987e9c5c982e51e1d28f40753f693f412dd1b298",
+    "bytes": 1357066
   },
   {
     "path": "canvaskit/canvaskit.wasm",
-    "bytes": 7229467,
-    "sha256": "6bdfaa51c76845c02ea90153d44f56f99da51de44a7ee0ea15ccaeb33ed8f476"
+    "sha256": "6bdfaa51c76845c02ea90153d44f56f99da51de44a7ee0ea15ccaeb33ed8f476",
+    "bytes": 7229467
   },
   {
     "path": "canvaskit/chromium/canvaskit.js",
-    "bytes": 86496,
-    "sha256": "d2aceb0e24ead163ab289a165ca0e26a36fa26d7118f5a295b8854d59d892896"
+    "sha256": "d2aceb0e24ead163ab289a165ca0e26a36fa26d7118f5a295b8854d59d892896",
+    "bytes": 86496
   },
   {
     "path": "canvaskit/chromium/canvaskit.js.symbols",
-    "bytes": 1274971,
-    "sha256": "23a68c0f21677d699eaf86516fb2081556b313d1e429d61c4cb7fbfeb84d9986"
+    "sha256": "23a68c0f21677d699eaf86516fb2081556b313d1e429d61c4cb7fbfeb84d9986",
+    "bytes": 1274971
   },
   {
     "path": "canvaskit/chromium/canvaskit.wasm",
-    "bytes": 5760502,
-    "sha256": "c2fc2864763540922c71d464e983bebf97b3a5312fd01c6a8988969747d13314"
+    "sha256": "c2fc2864763540922c71d464e983bebf97b3a5312fd01c6a8988969747d13314",
+    "bytes": 5760502
   },
   {
     "path": "canvaskit/experimental_webparagraph/canvaskit.js",
-    "bytes": 76497,
-    "sha256": "803f7bab5f280fb6793495573bc83e6f70110916f75878a79c41e30b86585df8"
+    "sha256": "803f7bab5f280fb6793495573bc83e6f70110916f75878a79c41e30b86585df8",
+    "bytes": 76497
   },
   {
     "path": "canvaskit/experimental_webparagraph/canvaskit.js.symbols",
-    "bytes": 1004464,
-    "sha256": "5746d266932128f390441e40139649b186e2c80322be100867b0aef69b34db0e"
+    "sha256": "5746d266932128f390441e40139649b186e2c80322be100867b0aef69b34db0e",
+    "bytes": 1004464
   },
   {
     "path": "canvaskit/experimental_webparagraph/canvaskit.wasm",
-    "bytes": 4138344,
-    "sha256": "6b916e684369558b9a4fdd774fedf2717d7481cf0b7dffb28e084129512bbd3f"
+    "sha256": "6b916e684369558b9a4fdd774fedf2717d7481cf0b7dffb28e084129512bbd3f",
+    "bytes": 4138344
   },
   {
     "path": "canvaskit/skwasm.js",
-    "bytes": 63316,
-    "sha256": "e0316a798a929008cf9221d9ae0e8a4e0a5f07869ff2c0ad68a71f56ab9998a4"
+    "sha256": "e0316a798a929008cf9221d9ae0e8a4e0a5f07869ff2c0ad68a71f56ab9998a4",
+    "bytes": 63316
   },
   {
     "path": "canvaskit/skwasm.js.symbols",
-    "bytes": 1541208,
-    "sha256": "5e13d39db7315f06e6edd2cd3f4bf3a970bbf0cf33d128a38b6fccf4d25fec8b"
+    "sha256": "5e13d39db7315f06e6edd2cd3f4bf3a970bbf0cf33d128a38b6fccf4d25fec8b",
+    "bytes": 1541208
   },
   {
     "path": "canvaskit/skwasm.wasm",
-    "bytes": 3580947,
-    "sha256": "084a99454e405ad9e396803f5c02369562c92210ad9ff83a053ca68a1047a8f4"
+    "sha256": "084a99454e405ad9e396803f5c02369562c92210ad9ff83a053ca68a1047a8f4",
+    "bytes": 3580947
   },
   {
     "path": "canvaskit/skwasm_heavy.js",
-    "bytes": 63429,
-    "sha256": "fbf1c3374cd28b38ea4c48f8189012263c40e78e0a55323a557443c97a58c58c"
+    "sha256": "fbf1c3374cd28b38ea4c48f8189012263c40e78e0a55323a557443c97a58c58c",
+    "bytes": 63429
   },
   {
     "path": "canvaskit/skwasm_heavy.js.symbols",
-    "bytes": 1666301,
-    "sha256": "5dbcc8bc79d9af9aba141a682ac0378f17242ae62b2338be2b979361694c8ca2"
+    "sha256": "5dbcc8bc79d9af9aba141a682ac0378f17242ae62b2338be2b979361694c8ca2",
+    "bytes": 1666301
   },
   {
     "path": "canvaskit/skwasm_heavy.wasm",
-    "bytes": 5172643,
-    "sha256": "8b8279650b1847d8259ad4591c5cb7cb635b513134ec7565f85b1aa4271d896c"
+    "sha256": "8b8279650b1847d8259ad4591c5cb7cb635b513134ec7565f85b1aa4271d896c",
+    "bytes": 5172643
   },
   {
     "path": "canvaskit/wimp.js",
-    "bytes": 58396,
-    "sha256": "3f2cc5ae040789508b6914897a9858389a496b3a7cadcc71ef120cca99f70586"
+    "sha256": "3f2cc5ae040789508b6914897a9858389a496b3a7cadcc71ef120cca99f70586",
+    "bytes": 58396
   },
   {
     "path": "canvaskit/wimp.js.symbols",
-    "bytes": 1801519,
-    "sha256": "f86ba748d1f9c522e9eeffe39db4e1ef32605beaf52d2a87bc51a9368e772017"
+    "sha256": "f86ba748d1f9c522e9eeffe39db4e1ef32605beaf52d2a87bc51a9368e772017",
+    "bytes": 1801519
   },
   {
     "path": "canvaskit/wimp.wasm",
-    "bytes": 3514226,
-    "sha256": "5c34d37553d9ff2cf4be0de2288914b524fae40588aeadaa51facb1ec6d7eab4"
+    "sha256": "5c34d37553d9ff2cf4be0de2288914b524fae40588aeadaa51facb1ec6d7eab4",
+    "bytes": 3514226
   },
   {
     "path": "favicon.png",
-    "bytes": 1526,
-    "sha256": "db1d9fad0ff456eca24300a80f767b188f066ca0cd3071d71f95c98b9f33ff5f"
+    "sha256": "db1d9fad0ff456eca24300a80f767b188f066ca0cd3071d71f95c98b9f33ff5f",
+    "bytes": 1526
   },
   {
     "path": "flutter.js",
-    "bytes": 9553,
-    "sha256": "a483fd28f51ed2fadd0da3fade5b672eba56310d549d736ce62eabf624a6a578"
+    "sha256": "a483fd28f51ed2fadd0da3fade5b672eba56310d549d736ce62eabf624a6a578",
+    "bytes": 9553
   },
   {
     "path": "flutter_bootstrap.js",
-    "bytes": 9975,
-    "sha256": "0a9710f5aea49cecee0a1b069482b283fab68fab55f7cb1ad850fc6f589bc0fc"
+    "sha256": "4736a2eb2db25142962a8637e98bf72d9255a407dc717d6e32ae8e6908d69340",
+    "bytes": 9974
   },
   {
     "path": "flutter_service_worker.js",
-    "bytes": 784,
-    "sha256": "a131df5ca46154cc4eb79044f7f5a14029c2f8bfccf8cef34e3ec3b5a9f5a88c"
+    "sha256": "a131df5ca46154cc4eb79044f7f5a14029c2f8bfccf8cef34e3ec3b5a9f5a88c",
+    "bytes": 784
   },
   {
     "path": "icons/Icon-192.png",
-    "bytes": 28062,
-    "sha256": "e2d9f66cbb0bb1aedea9354594435eb01325570dd272acd05d419ae9363d7fd5"
+    "sha256": "e2d9f66cbb0bb1aedea9354594435eb01325570dd272acd05d419ae9363d7fd5",
+    "bytes": 28062
   },
   {
     "path": "icons/Icon-512.png",
-    "bytes": 180952,
-    "sha256": "0bdd6105955a393f3dcf9216c3926f8716814a7e1e82c5421f585afa29685a41"
+    "sha256": "0bdd6105955a393f3dcf9216c3926f8716814a7e1e82c5421f585afa29685a41",
+    "bytes": 180952
   },
   {
     "path": "icons/Icon-maskable-192.png",
-    "bytes": 18774,
-    "sha256": "b27b7ae79d230ef4e31335c81f999a529468ae2b1038672df3577f651d6d41e4"
+    "sha256": "b27b7ae79d230ef4e31335c81f999a529468ae2b1038672df3577f651d6d41e4",
+    "bytes": 18774
   },
   {
     "path": "icons/Icon-maskable-512.png",
-    "bytes": 117458,
-    "sha256": "cc2ac6651addb4ed47b18a2b3822b97f76db85b9f49daff80841ceaedb114706"
+    "sha256": "cc2ac6651addb4ed47b18a2b3822b97f76db85b9f49daff80841ceaedb114706",
+    "bytes": 117458
   },
   {
     "path": "index.html",
-    "bytes": 3154,
-    "sha256": "b125c6afef206bfb60f422799cf7c9530084285e5af2c95a21c353a3fe1e20d0"
+    "sha256": "b125c6afef206bfb60f422799cf7c9530084285e5af2c95a21c353a3fe1e20d0",
+    "bytes": 3154
   },
   {
     "path": "main.dart.js",
-    "bytes": 7776511,
-    "sha256": "201adefa443fb2bfb9549dd8a15745053fb4e7b4f292060f29394c04819cbc79"
+    "sha256": "a5a5dde7131cfbfef99a6d4c5d9638d99033a5cc64302a16f33a31cd153cc361",
+    "bytes": 7784575
   },
   {
     "path": "manifest.json",
-    "bytes": 929,
-    "sha256": "fa8aba8545df5ba4c52a299e0dd33505c9ae71b7d195540da03f3bbdcb2a9bb2"
+    "sha256": "fa8aba8545df5ba4c52a299e0dd33505c9ae71b7d195540da03f3bbdcb2a9bb2",
+    "bytes": 929
   },
   {
     "path": "version.json",
-    "bytes": 106,
-    "sha256": "240d07f1f279dfe413eaa4c40df739c08e8417589e8dd8bf9fcef2d8c649dc3f"
+    "sha256": "240d07f1f279dfe413eaa4c40df739c08e8417589e8dd8bf9fcef2d8c649dc3f",
+    "bytes": 106
   }
 ]
